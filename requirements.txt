@@ -1,0 +1,7 @@
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.5
+# 采集子系统基础依赖。Scrapy 与 Trafilatura 为可选增强依赖，基础环境使用轻量正文提取。
+pypdf>=5.0
+httpx>=0.27
+lxml>=5.0

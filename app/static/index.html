@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>业务政策研究工作台</title>
+<link rel="stylesheet" href="/css/style.css?v=5">
+<link rel="stylesheet" href="/css/workspace.css?v=5">
+<link rel="stylesheet" href="/css/research.css?v=5">
+<link rel="stylesheet" href="/css/ingest.css?v=5">
+</head>
+<body>
+<div class="layout">
+  <aside class="side">
+    <a class="brand" href="#/dashboard">
+      <div class="logo" aria-hidden="true">研</div>
+      <div class="brand-t">财研<span>业务政策研究工作台</span></div>
+    </a>
+    <nav id="nav" aria-label="主导航">
+      <a href="#/dashboard" data-nav="dashboard"><span aria-hidden="true">⌂</span>工作台</a>
+      <a href="#/topics" data-nav="topics"><span aria-hidden="true">⌕</span>开始研究</a>
+      <div class="nav-label">我的工作</div>
+      <a href="#/projects" data-nav="projects"><span aria-hidden="true">▤</span>决策事项</a>
+      <a href="#/reports" data-nav="reports"><span aria-hidden="true">▧</span>决策材料</a>
+      <div class="nav-label">资料</div>
+      <a href="#/regulations" data-nav="regulations"><span aria-hidden="true">▱</span>证据库</a>
+    </nav>
+    <div class="side-foot">
+      <div class="foot-item disclaimer">内容仅供决策参考，不构成专业意见。</div>
+    </div>
+  </aside>
+
+  <main class="main" id="main-content">
+    <header class="topbar">
+      <h1 id="crumb">工作台</h1>
+      <div class="topbar-actions">
+        <button class="ghost" id="panel-toggle" aria-controls="panel" aria-expanded="false" hidden>引用依据 ▸</button>
+        <a class="btn sub top-new" href="#/projects/new">＋ 新建事项</a>
+      </div>
+    </header>
+    <nav class="library-nav" id="library-nav" aria-label="证据库导航" hidden>
+      <a href="#/regulations" data-library="regulations">政策法规</a>
+      <a href="#/cases" data-library="cases">公开案例</a>
+      <a href="#/knowledge" data-library="knowledge">专业资料</a>
+      <a href="#/ingest" data-library="ingest">导入与来源</a>
+    </nav>
+    <div id="view" class="view" aria-busy="true"><div class="loading" role="status">加载中…</div></div>
+  </main>
+
+  <aside class="panel" id="panel" hidden>
+    <div class="panel-h">引用依据<button class="ghost" id="panel-close" aria-label="关闭引用依据">×</button></div>
+    <div id="panel-evidence"></div>
+
+    <div id="panel-ai"></div>
+  </aside>
+</div>
+<nav class="mobile-nav" aria-label="移动主导航">
+  <a href="#/dashboard" data-mobile-nav="dashboard"><span>⌂</span>工作台</a>
+  <a href="#/topics" data-mobile-nav="topics"><span>⌕</span>研究</a>
+  <a href="#/projects" data-mobile-nav="projects"><span>▣</span>事项</a>
+  <a href="#/reports" data-mobile-nav="reports"><span>▤</span>材料</a>
+  <a href="#/regulations" data-mobile-nav="regulations"><span aria-hidden="true">▱</span>证据库</a>
+</nav>
+<script src="/js/ingest.js?v=4"></script>
+<script src="/js/app.js?v=5"></script>
+</body>
+</html>
